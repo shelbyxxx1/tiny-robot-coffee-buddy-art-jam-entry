@@ -2,7 +2,9 @@ import base64
 import os
 import shutil
 import struct
+import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from image_data import DATA_B64
 
 
